@@ -24,3 +24,4 @@ published: true
 - [To be, or not to be — 1998/4/16](https://www.l.u-tokyo.ac.jp/~takegawa/columns/col19980416.html)
 - https://x.com/Sapphire_Lilith/status/2126069907372831068
 - https://x.com/Zaslon/status/1837454086217568329
+- [理解と集中を手放さないため、紙とペンを使ってAIと対話する -- 2026-11-27](https://motemen.hatenablog.com/entry/2026/11/scribe-loop)
