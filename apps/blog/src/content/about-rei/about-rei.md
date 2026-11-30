@@ -6,7 +6,7 @@ tags: []
 published: true
 ---
 
-![face#small](../seli-ni-tsuite/face.jpg)
+![face#small](../seli-ni-tsuite/face.webp)
 
 rei78_4eの自我。個人的な名義。
 

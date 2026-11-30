@@ -51,9 +51,9 @@ niriをはじめとして多くのTiling WMがキーバインドベースの操�
 人に依るとは思いますが私はniriで[rofi](https://github.com/davatorium/rofi)というランチャーを多用してます。アプリケーションランチャーから、`cliphist`のセレクター、オーディオの出力先変更までrofiをインターフェースとして用いて#footnote[rofiには`-dmenu`というオプションがありこれを用いるとshellからstdinを経由して選択ランチャーのような使い方が可能です。これを使うことで簡単にGUIのセレクターをbash scriptなどに組み込めます。デスクトップ環境で用いるにはTUIなどよりGUIの方が都合がいいので便利。]います。
 
 :::image-row
-![rofi](./rofi.png)
-![rofi_chiphist](./rofi_cliphist.png)
-![rofi_audio](./rofi_audio.png)
+![rofi](./rofi.webp)
+![rofi_chiphist](./rofi_cliphist.webp)
+![rofi_audio](./rofi_audio.webp)
 :::
 
 こういった自分向けを環境はGNOMEやKDEといった全部載せ環境とは相性が悪く、ワークフローの変更を行わざるを得ないです。

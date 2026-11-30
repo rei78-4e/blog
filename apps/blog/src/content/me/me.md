@@ -15,7 +15,7 @@ published: true
 
 <a href="../about-rei" class="link--underline link--external" target="_blank" rel="noopener noreferrer">Reiについてはこちら</a>
 
-![my draw#small](./logo.png)
+![my draw#small](./logo.webp)
 
 (<span class="age"></span>) RustでCLIツールなどを書いてます。最近はGleamとか言語処理系にも興味あったり?。好きな記号は`|>`。
 
@@ -85,5 +85,5 @@ letter-spacing: 0.01em;
 へご連絡ください。
 
 [![uliboooo-banner#download#small](./banners/uliboooo_b.webp)](https://raw.githubusercontent.com/rei78-4e/blog/main/apps/blog/src/content/me/banners/uliboooo_b.webp)
-[![keita_kawase_banner#no-deco](./banners/keita_kawase.png)](https://keitagame.github.io/)
+[![keita_kawase_banner#no-deco](./banners/keita_kawase.webp)](https://keitagame.github.io/)
 [![qian39_dev#no-deco](./banners/qial39.svg)](https://search3958.github.io?value=link1)

@@ -52,11 +52,11 @@ _"Keychron B1 Pro"(6,930円)_ とかがありますが、それくらいでメ�
 
 [こういった](https://support.lenovo.com/jp/ja/accessories/acc500164-thinkpad-trackpoint-keyboard-ii-overview-and-service-parts)製品もあるにはあるんですが、トラックパッドないしなぁと。(ThinkPad的には赤ポチあるからいいだろ判定でしょうけど)
 
-![](./k.jpeg)
+![](./k.webp)
 
 こういう感じにキーボード部分だけを取り出したようなデバイスが欲しい...
 
-![#middle](./thinkpad_cut.JPG)
+![#middle](./thinkpad_cut.webp)
 
 = 余談
 
@@ -78,7 +78,7 @@ _"Keychron B1 Pro"(6,930円)_ とかがありますが、それくらいでメ�
 あと、途中で出てきた自作パームレスト。木の加工とか面倒だったのでダンボールです。ちゃんとしたのは探せば売ってそう。
 
 :::image-row
-![](./self.jpeg)
-![](./self2.jpeg)
-![](./self3.jpg)
+![](./self.webp)
+![](./self2.webp)
+![](./self3.webp)
 :::

@@ -36,7 +36,7 @@ _emphasis_
 
 この例では"隠しファイル"がboxになるため単語中で改行されない。
 
-![rendered](./unbreakable_line.png)
+![rendered](./unbreakable_line.webp)
 
 ## footnotes
 
@@ -46,7 +46,7 @@ this is an apple.#footnotes[but it is may poison apple.]
 
 番号付けを自分でやらなくよくて便利。`touying`[^1]なども対応しているので便利(👇)。
 
-![footnote_eg](./footnotes_eg.png)
+![footnote_eg](./footnotes_eg.webp)
 
 ## heading
 
@@ -73,7 +73,7 @@ to start...
 
 これがこうなる
 
-![num#middle](./heading_num.png)
+![num#middle](./heading_num.webp)
 
 [^1]: typstでslideぽいPDFを生成するやつ[Getting Stated](https://touying-typ.github.io/docs/start?utm_source=chatgpt.com)
 

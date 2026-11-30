@@ -17,7 +17,7 @@ Helixは実用的なエディタです。導入したそのままで期待通り
 
 この思想によってlspもtree-sitterもformatterも自動で設定される。`--health`オプションで現在どのlspなどが使えるかがわかるので`grep`や`rg`で確認してみるといいかもしれない。
 
-![helix health](helix_health.png)
+![helix health](helix_health.webp)
 
 この設計が便利なのは`nix develop`でも`dnf install`でもいいのだけれど、そのPATH上に必要なツールがあればhelixは自動でそれを使う。つまり書きたい言語が増えるたびに`vim.lsp.enable("lang-name")`をlsp.luaに追記するする手間がいらないということ。
 

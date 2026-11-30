@@ -7,7 +7,7 @@ tags: ["me"]
 published: true
 ---
 
-![face#small](./face.jpg)
+![face#small](./face.webp)
 
 創作物などに向けた名義。れいの中の人ともいう。百合好き。
 

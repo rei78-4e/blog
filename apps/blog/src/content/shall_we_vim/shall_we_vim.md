@@ -12,7 +12,7 @@ published: true
 
 自由で高速で効率的なエディター。
 
-![neovim 0.12](./nvim.png)
+![neovim 0.12](./nvim.webp)
 
 ## Vim or Neovim?
 

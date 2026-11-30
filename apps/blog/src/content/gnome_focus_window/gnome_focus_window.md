@@ -10,10 +10,10 @@ published: true
 
 turn on `Settings, Accessibility, Pointing and Clicking, Active Windows on Hover`.
 
-![desc](./screenshot.png)
+![desc](./screenshot.webp)
 
 ## if you want to raise windows
 
 turn on `Tweaks, Windows, Raise Windows When Focused(the bottom)`.
 
-![desc](./tweaks.png)
+![desc](./tweaks.webp)

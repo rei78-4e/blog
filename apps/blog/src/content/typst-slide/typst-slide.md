@@ -50,13 +50,13 @@ level 2,3はそれぞれ小見出しになる。
 ```
 
 :::image-row
-![1#medium](./pages/pros.png)
-![2#medium](./pages/pros_cont.png)
+![1#medium](./pages/pros.webp)
+![2#medium](./pages/pros_cont.webp)
 :::
 
 :::image-row
-![3#medium](./pages/cons.png)
-![4#medium](./pages/cons_cont.png)
+![3#medium](./pages/cons.webp)
+![4#medium](./pages/cons_cont.webp)
 :::
 
 ## 画像挿入
@@ -67,7 +67,7 @@ level 2,3はそれぞれ小見出しになる。
 #image("ls_config.png")
 ```
 
-![img](./img.png)
+![img](./img.webp)
 
 ## 画像とテキストを横並び
 
@@ -86,7 +86,7 @@ level 2,3はそれぞれ小見出しになる。
 )
 ```
 
-![im](./img_and_text.png)
+![im](./img_and_text.webp)
 
 余談ですがtypstで`#grid()`などの関数内に入ってしまえばマークアップからコードに切り替わっているので`#text()`などと`#`をつけることは不要だそう。(というかlspがerror出した)
 
@@ -104,7 +104,7 @@ level 2,3はそれぞれ小見出しになる。
 ]
 ```
 
-![q](./qq.png)
+![q](./qq.webp)
 
 ## 表示のアニメーション
 
@@ -132,8 +132,8 @@ PDFにexportする関係上、アニメーションというよりはそのエ�
 は以下の2枚のPDFページとなって生成される。これを1枚ずつ全画面表示できるPDFビューア(`pdfpc`とか)。
 
 :::image-row
-![1#medium](./pdf1.png)
-![2#medium](./pdf2.png)
+![1#medium](./pdf1.webp)
+![2#medium](./pdf2.webp)
 :::
 
 ## 意図しない改行を防ぐ
@@ -156,7 +156,7 @@ PDFにexportする関係上、アニメーションというよりはそのエ�
 => Excelの設定ファイル#footnote[あるのか知らんけど]はExcelからしか読めない
 ```
 
-![footnotes#upper](./foot.png)
+![footnotes#upper](./foot.webp)
 
 ## Compile to PDF
 

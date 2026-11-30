@@ -12,7 +12,7 @@ published: false
 
 Keychronからリリースされたトラックボールマウス。
 
-![](./nape.jpeg.png)
+![](./nape.jpeg.webp)
 
 ## 前提
 

@@ -17,7 +17,7 @@ GUIではGNOMEのNautilusやKDEなどのDolphinがあります。でもマウス
 
 [Github-yazi](https://github.com/sxyazi/yazi)
 
-![](./yazi_ss.png)
+![](./yazi_ss.webp)
 
 基本的な操作はvimな感じで`hjkl`でディレクトリ移動とファイル選択のカーソル移動ができる。
 こういう時vimに慣れていると便利。
@@ -26,14 +26,14 @@ GUIではGNOMEのNautilusやKDEなどのDolphinがあります。でもマウス
 
 またprefixキーを用いて特定のディレクトリへのジャンプなども対応しています(`g␣`)。
 
-![](./yazi_menu.png)
+![](./yazi_menu.webp)
 
 prefix後にヘルプが出るのも良い。
 
 ターミナルが対応していれば画像などもプレビューできます。特定のツールがあればsvgやmp4などのプレビューも可能です。(mp4はサムネイルだけ)
 svgは[resvg](https://github.com/linebender/resvg)など。詳しくは[Installation - Yazi](https://yazi-rs.github.io/docs/installation/)にて。あとプレビュー枠に必要なツールの名前が出ることもあります。
 
-![](./preview_yazi.png)
+![](./preview_yazi.webp)
 
 ### 個人的に使ってるメイン機能
 
@@ -56,7 +56,7 @@ svgは[resvg](https://github.com/linebender/resvg)など。詳しくは[Installa
 
 tabキーでファイル/ディレクトリの情報も見れる。
 
-![#upper](./info_yazi.png)
+![#upper](./info_yazi.webp)
 
 あと拡張機能もあるらしいが面倒そうなのでわたしは使ってない。
 
@@ -83,7 +83,7 @@ use = false
 
 一応私のneovimの設定ファイルたちも置いておきます。割とシンプルにしてます。[dotfiles-neovim](https://github.com/rei78-4e/dotfiles/tree/main/.config/nvim)
 
-![](../shall_we_vim/nvim.png)
+![](../shall_we_vim/nvim.webp)
 
 ## Git Client: Lazygit
 
@@ -97,7 +97,7 @@ Go製のTUI Gitクライアント。
 
 ワンクリックでできることは割と`lagygit`でやって、from toなどを明示したい時はCLIみたいな感じかも。
 
-![](./lagygit.png)
+![](./lagygit.webp)
 
 あとは、私が割とgit関連でalice(abbr)を貼ってるからそれで済むことも多いのかも。以下の`gls`とかずっと使ってる。
 
@@ -120,7 +120,7 @@ abbr gb="git branch"
 
 個人的にはそこまで頻繁に使っているわけではないですが何かと便利なのと画面が動いて好きなのでご紹介。
 
-![](./btop.png)
+![](./btop.webp)
 
 ## オーディオセレクター?: wiremix
 
@@ -130,7 +130,7 @@ pavucontrolのTUI版的なやつ。
 
 Linuxのpipewireなどを使ってる時の出力先の変更とか。音量操作はキーボードで十分なんですが、Bluetoothのヘッドホン使ってるときに一瞬スピーカー使いたい時とかに便利です。
 
-![#middle](./wiremix.png)
+![#middle](./wiremix.webp)
 
 ## Bluetoothマネージャー: bluetui
 
@@ -138,7 +138,7 @@ Linuxのpipewireなどを使ってる時の出力先の変更とか。音量操�
 
 Bluetoothの接続やペアリングなどをTUIでできるラッパー的な。たまに使う程度なのでCLIを覚えるのは嫌。
 
-![](./bluetui.png)
+![](./bluetui.webp)
 
 ## Network manager: nmtui
 
@@ -148,7 +148,7 @@ NetworkManagerに付属するTUIのマネージャー。ここまでに紹介し
 
 あと背景が透過されているという状態を考えていないのか、透過されたターミナルで開くと可読性が地獄になります。(シャドウぽいのが描画されてる時点で割と察せる部分もありますが)
 
-![](./nmtui.png)
+![](./nmtui.webp)
 
 ## ファイル検索: fzf
 
@@ -169,7 +169,7 @@ function g() {
 ghqというgit repoを管理するツールがあり、それらの管理下のリストからrepoを選択して、フルパスを生成(ghqのroot + 選択repo)。  
 => それを$()内で行い、cdすることでファジーにrepoを検索, 移動できるようになる。
 
-![](./fzf_g_fn.png)
+![](./fzf_g_fn.webp)
 
 ## なぜTUIにするのか
 
@@ -191,11 +191,11 @@ GNOME系(GTK)やKDE(Qt)などである程度の統一感はあれど、操作感
 
 以下は私のwaybarの一部です。CPU温度やネットワークなどのステータスを上部のバーに表示しているのですが、先程の一部のTUIはここからクリックで起動できるようになっています。
 
-![](./waybar.png)
+![](./waybar.webp)
 
 そしてHyprland専用に近いのですが、フロート状態で起動することで臨時的に詳細なステータスなどを見ることができます。
 
-![](./test_btop_float.png)
+![](./test_btop_float.webp)
 
 Hyprlandは起動したウィンドウの`class`や`title`によってウィンドウルールを適用することができるので、waybarからの起動時に`class`を指定することでwaybarから起動された時だけ`btop`を`flaot` + `center`で起動するなどができます。
 

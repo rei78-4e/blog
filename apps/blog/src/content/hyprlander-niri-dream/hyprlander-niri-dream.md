@@ -51,15 +51,15 @@ NiriはWorkspaceにはいくらでもウィンドウを並べることができ�
 
 hyprlandとかは1つの作業空間がworkspaceを跨いだり、溢れたりしてしまう。
 
-![tra](./traditional_workspace_overflow.png)
+![tra](./traditional_workspace_overflow.webp)
 
 Niriはちゃんと1つの作業空間が1つのworkspaceに対応する感じ。青色が1つの作業です。
 
-![niri](./niri_infinite_workspace.png)
+![niri](./niri_infinite_workspace.webp)
 
 また、デフォルトでOverviewという機能を搭載していて、以下のようにworkspaces全体を俯瞰することが可能です。
 
-![overview](./niri_overview.png)
+![overview](./niri_overview.webp)
 
 こういうベーシックな機能がプラグインとか無しで使えるのは便利ですね。
 
@@ -69,7 +69,7 @@ Niriはちゃんと1つの作業空間が1つのworkspaceに対応する感じ�
 
 そのため?、Niriには標準でoverviewがあるのでしょうし、scopeを指定してウィンドウをスイッチするような機能もあります(`Super + Tab`)。
 
-![2](./over_view2.png)
+![2](./over_view2.webp)
 
 こういった面ではHyprlandの方が認知負荷は小さいですし、ある程度ウィンドウの整理をしようという気にもなるので、無限に作業が混ざることも少なそうです。
 

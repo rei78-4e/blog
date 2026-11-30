@@ -29,7 +29,7 @@ published: false
 
 
 
-![](./table.png)
+![](./table.webp)
 要素というかカテゴリーか.
 
 ## そもそもプロジェクトファイル

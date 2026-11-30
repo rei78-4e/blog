@@ -180,4 +180,4 @@ npm run prepare:git
 
 募集中です。以下に例。200x40px
 
-[![pre](./links_preview.png)](https://rei78.cc/blog/me/#links)
+[![pre](./links_preview.webp)](https://rei78.cc/blog/me/#links)

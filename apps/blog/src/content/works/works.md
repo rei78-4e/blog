@@ -16,7 +16,7 @@ TSへ書き換えて別コマンドになった。
 
 [Github Repository](https://github.com/rei78-4e/ghost_git_writer)
 
-![ggw#upper](./eg-of-ggw.png)
+![ggw#upper](./eg-of-ggw.webp)
 
 ## dotfiles
 
@@ -24,7 +24,7 @@ Hyprland + Archを中心としたdotfiles。個人用ですが、ある程度汎
 
 [GitHub Repository](https://github.com/rei78-4e/dotfiles)
 
-![Hl](./my_my.png)
+![Hl](./my_my.webp)
 
 ## wlmstr
 
@@ -32,7 +32,7 @@ awww を利用した stateful な壁紙管理 CLI ツールです。指定した
 
 [GitHub Repository](https://github.com/rei78-4e/wlmstr)
 
-![wlmstr help](./wlmstr_help.png)
+![wlmstr help](./wlmstr_help.webp)
 
 ## hyprPanopticon
 
@@ -40,7 +40,7 @@ Hyprlandでworkspaceを円形に一覧するツール。Rust, GTK4, Layer shell.
 
 [Github Repository](https://github.com/rei78-4e/hyprPanopticon), [Web site](https://hyprpanopticon.uliboooo.dev/)
 
-![hyprPanopticon](./hyprPanopticon.png)
+![hyprPanopticon](./hyprPanopticon.webp)
 
 ## 初心者向けLinux doc
 
@@ -50,7 +50,7 @@ Hyprlandでworkspaceを円形に一覧するツール。Rust, GTK4, Layer shell.
 
 [GitHub Repository](https://github.com/linux-club-tid/linux-docs-next), [Website](https://linux-docs-next.pages.dev/)
 
-![screenshot](./screenshot_linudoc.png)
+![screenshot](./screenshot_linudoc.webp)
 
 ## easy_storage
 
@@ -79,7 +79,7 @@ VoiSona Talk などから出力された音声ファイルの名前を、台詞�
 [GUI](https://github.com/rei78-4e/track2line_gui)
 [Lib](https://github.com/rei78-4e/track2line_lib)
 
-![t2l-img](./t2l-gui.png)
+![t2l-img](./t2l-gui.webp)
 
 ## hypr-presto
 
@@ -87,7 +87,7 @@ GTK製のWayland向けアプリランチャー。アプリを1つのキースト
 
 [Github Repository](https://github.com/rei78-4e/hypr-presto)
 
-![demo-presto](./demo-presto.png)
+![demo-presto](./demo-presto.webp)
 
 ## cli_playground
 
@@ -95,8 +95,8 @@ CLIにおける引数などの一般的な、解析結果のみを表示する�
 
 [GitHub Repository](https://github.com/rei78-4e/cli_playground)
 
-![1#upper](./cli-play1.png)
-![2#upper](./cli-play2.png)
+![1#upper](./cli-play1.webp)
+![2#upper](./cli-play2.webp)
 
 ## voime
 
@@ -116,7 +116,7 @@ GitHubのIssuesと似たような課題管理をローカルで行うための�
 
 [GitHub Repository](https://github.com/rei78-4e/fork_notes)
 
-![demo](./fork_notes_shot.png)
+![demo](./fork_notes_shot.webp)
 
 ## task_manage_practice_mbt
 
@@ -136,7 +136,7 @@ x.comへアクセスした際に[hacker news](https://news.ycombinator.com/)に�
 
 [Github Repository](https://github.com/rei78-4e/lisp_min_practice)
 
-![result](./shot_of_lisp_machine.png)
+![result](./shot_of_lisp_machine.webp)
 
 ## blog
 

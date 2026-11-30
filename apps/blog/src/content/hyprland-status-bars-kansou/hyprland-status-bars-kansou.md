@@ -28,7 +28,7 @@ hlはhyprlandの略です。
 
 [GitHub](https://github.com/alexays/waybar), [My waybar config👇](https://github.com/rei78-4e/dotfiles/tree/main/.config/waybar)
 
-![waybar](./waybar.png)
+![waybar](./waybar.webp)
 
 ## Ashell
 
@@ -48,7 +48,7 @@ hlはhyprlandの略です。
 - 好きなデザインがあるとそれに合わせるのは難しそう
   :::
 
-![ashell](./ashell.png)
+![ashell](./ashell.webp)
 
 ## Noctalia
 
@@ -78,11 +78,11 @@ ashellに手軽がカスタム性がついた感じ。
 - アイコンの画像化はいいけど、個人的にはnerd fonts使って雰囲気を合わせることができるwaybarの方が好きだったり
   :::
 
-![Noctalia](./noc/noctalia.png)
+![Noctalia](./noc/noctalia.webp)
 :::image-row
-![noctalia menu#small](./noc/noc_2.png)
-![noc#small](./noc/date.png)
-![noc#upper](./noc/config_gui.png)
+![noctalia menu#small](./noc/noc_2.webp)
+![noc#small](./noc/date.webp)
+![noc#upper](./noc/config_gui.webp)
 :::
 
 ## まとめ?

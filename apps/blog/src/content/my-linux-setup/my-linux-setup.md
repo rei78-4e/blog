@@ -6,7 +6,7 @@ tags: ["column", "dev", "env", "nvim"]
 published: true
 ---
 
-![my desktop](./imgs/desktop.png)
+![my desktop](./imgs/desktop.webp)
 
 dotfilesは[こちら(GitHub)](https://github.com/rei78-4e/dotfiles)。
 
@@ -65,8 +65,8 @@ vscode -> nvim -> helix -> nvimといった感じで、一瞬helixを使って�
 左がfzfなfile picker, 右がlspの一覧。どちらの似たUIで操作できるのでスイッチコストが低め。lsp経由のcode actionsなども似たUIなので楽。
 
 :::image-row
-![snacks.nvim file piker on nvim#medium](./imgs/nvim-picker.png)
-![lsp on nvim#medium](./imgs/nvim_lsp.png)
+![snacks.nvim file piker on nvim#medium](./imgs/nvim-picker.webp)
+![lsp on nvim#medium](./imgs/nvim_lsp.webp)
 :::
 
 ## Window Manager: Hyprland
@@ -90,7 +90,7 @@ vscode -> nvim -> helix -> nvimといった感じで、一瞬helixを使って�
 
 これはBarで細長くてスクショに入らないので切って並べてますが、上からleft, center(正確には温度計以降がright), rightになってます。特にrightのシステム系はそれぞれhyprlandのfloating windowでkittyを起動して適切なTUIが動くようになってます。[^4]
 
-![waybar](./imgs/waybar.png)
+![waybar](./imgs/waybar.webp)
 
 ### キーボードだけのウィンドウ リサイズ
 
@@ -107,10 +107,10 @@ https://x.com/rei78_4e/status/2071042133914755396
 左上からapp launcher, clipboard history, コマンドパレット, 即時lockとかlogoutとか。パレットはキーバインドにするほどじゃないやつとか。
 
 :::image-row
-![lau#medium](./imgs/launcher.png)
-![lau#medium](./imgs/cliphist.png)
-![lau#medium](./imgs/cmd_pl.png)
-![lau#medium](./imgs/lcok.png)
+![lau#medium](./imgs/launcher.webp)
+![lau#medium](./imgs/cliphist.webp)
+![lau#medium](./imgs/cmd_pl.webp)
+![lau#medium](./imgs/lcok.webp)
 :::
 
 ## ターミナル: kitty

@@ -16,7 +16,7 @@ Powerline is a statusline plugin for vim, and provides statuslines and prompts f
 
 だそうです。まあ👇です。
 
-![Vimステータスラインのモード別表示例（NORMAL、INSERT、VISUAL、REPLACE）](./img.png)
+![Vimステータスラインのモード別表示例（NORMAL、INSERT、VISUAL、REPLACE）](./img.webp)
 
 == 色んなところで使える
 
@@ -38,11 +38,11 @@ vimのstatus lineなどは基本的に順序性の無い情報を並べるわけ
 
 例えば👇の画像は私のnvimのstatus lineですが、そこにある情報は`[mode branch diff path] [size lang position]`でありそれらは基本的に順序的な関連を持たないため、シンプルな長方形で区切っています。
 
-![](./my_line.png)
+![](./my_line.webp)
 
 しかし先程のpowerlineの例にある`unix < utf-8 < python < 2% < 1:1`は情報として順序的, 大小的関係はないのに、まるでunixの上にutf-8が存在するような表示になってしまっています。
 
-![#middle](./big_pl.png)
+![#middle](./big_pl.webp)
 
 = パスの表示とかは向いてると思う
 

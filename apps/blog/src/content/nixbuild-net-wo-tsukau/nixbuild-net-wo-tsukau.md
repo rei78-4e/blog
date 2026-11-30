@@ -12,4 +12,4 @@ published: false
 
 上記サイトでsign up.
 
-![img](./images/sign_upped.png)
+![img](./images/sign_upped.webp)

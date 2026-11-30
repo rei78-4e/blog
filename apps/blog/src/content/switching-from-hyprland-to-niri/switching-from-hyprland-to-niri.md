@@ -27,7 +27,7 @@ published: true
 
 overview機能👇 `Super+h|j|k|l`で移動もできる。現在画面をそのまま縮小した感じ。
 
-![overview#upper](./ov.png)
+![overview#upper](./ov.webp)
 
 = niriの悪いとこ(Hyprlandと比較して)
 
