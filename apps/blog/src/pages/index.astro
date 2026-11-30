@@ -79,37 +79,6 @@ const dateFormatter = new Intl.DateTimeFormat("ja-JP", {
   description="Compute on Snails"
   ogImage={withOgHash(blogPath("/og/index.png"), OG_SITE_NAME)}
 >
-  <form
-    class="article-search"
-    action={blogPath("/search/")}
-    method="get"
-    role="search"
-  >
-    <label class="sr-only" for="article-search-query">
-      Search article titles, text and URLs with a regular expression
-    </label>
-    <div class="article-search-field">
-      <svg
-        class="article-search-icon"
-        aria-hidden="true"
-        viewBox="0 0 24 24"
-        fill="none"
-      >
-        <circle cx="11" cy="11" r="6.5"></circle>
-        <path d="m16 16 4.25 4.25"></path>
-      </svg>
-      <input
-        id="article-search-query"
-        name="q"
-        type="search"
-        inputmode="search"
-        autocomplete="off"
-        spellcheck="false"
-        placeholder="Search articles…"
-      />
-      <button type="submit">Search</button>
-    </div>
-  </form>
   <section id="article-index">
     <h2>Articles</h2>
     <ul class="article-list">
@@ -144,73 +113,6 @@ const dateFormatter = new Intl.DateTimeFormat("ja-JP", {
 <style>
   h2 {
     font-size: 1.8rem;
-  }
-
-  .article-search {
-    margin: 2rem 0 2.25rem;
-  }
-
-  .article-search-field {
-    position: relative;
-    display: flex;
-    align-items: center;
-    border: 1px solid var(--line-color);
-    border-radius: 12px;
-    background: var(--table-bg);
-    transition: border-color 0.2s ease;
-  }
-
-  .article-search-field:hover {
-    border-color: var(--text-muted);
-  }
-
-  .article-search-field:focus-within {
-    border-color: var(--accent);
-  }
-
-  .article-search-icon {
-    position: absolute;
-    left: 1rem;
-    width: 1.25rem;
-    height: 1.25rem;
-    color: var(--text-muted);
-    stroke: currentColor;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-    pointer-events: none;
-  }
-
-  .article-search input {
-    width: 100%;
-    min-width: 0;
-    border: 0;
-    border-radius: inherit;
-    padding: 0.9rem 5.25rem 0.9rem 3rem;
-    background: transparent;
-    color: var(--text);
-    font: 500 1rem var(--base-fonts-mono);
-  }
-
-  .article-search input:focus-visible {
-    outline: none;
-  }
-
-  .article-search input::placeholder {
-    color: var(--text-muted);
-    opacity: 0.85;
-  }
-
-  .article-search button {
-    position: absolute;
-    right: 0.75rem;
-    border: 1px solid var(--line-color);
-    border-bottom-width: 2px;
-    border-radius: 5px;
-    padding: 0.15rem 0.4rem;
-    background: var(--table-stripe-bg);
-    color: var(--text-muted);
-    font: 0.72rem var(--base-fonts-mono);
-    cursor: pointer;
   }
 
   .article-list {

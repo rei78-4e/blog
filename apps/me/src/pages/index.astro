@@ -38,7 +38,8 @@ const articles = [
   </head>
   <body>
     <main>
-      <h1>れい(rei78)</h1>
+      <h1>れいはる(rei78)</h1>
+      <div class="main-content">
       <section class="my-info">
         <h2>About me</h2>
         <div class="my-info-head">
@@ -51,26 +52,45 @@ const articles = [
         <h3>Loves</h3>
         <p>文字, パスタ, かわいいもの, 雨, 傘, 硝子, 人形, data-driven, 口紅のついた吸い殻, コード, FP, 魔女, パーツの多くてヒラついた服</p>
 
-        <h3>Dev Env</h3>
-        <p>NixOS|Debian, ThinkPad</p>
+        <h3>Development Enviroments</h3>
+        <p>NixOS | Debian, <a href="https://github.com/rei78-4e/dotfiles"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="link--underline link--external"
+                          >dotfiles</a></p>
 
       </section>
 
-      <section class="contacts">
-        <h2>Contacts</h2>
-        <dl>
-          {
-            sns.map((item) => (
-              <dt>{item.label}</dt>
-              <dd><a href={item.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="link--underline link--external"
-              >{item.id}</a></dd>
-            ))
-          }
-       </dl>
-      </section>
+      <div class="elsewhere">
+          <section class="contacts">
+            <h2>Contacts</h2>
+            <dl>
+              {
+                sns.map((item) => (
+                  <dt>{item.label}</dt>
+                  <dd><a href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link--underline link--external"
+                  >{item.id}</a></dd>
+                ))
+              }
+           </dl>
+          </section>
+
+          <section class="articles">
+           <h2>Articles</h2>
+            <dl>{
+                articles.map((item) => (
+                  <dt>{item.label}</dt>
+                  <dd><a href={item.href} target="_blank" rel="noopener noreferrer"
+                  class="link--underline link--external"
+                  >{item.id}</a></dd>
+                ))
+                }
+            </dl>
+          </section>
+      </div>
 
       <section class="works">
        <h2>Works</h2>
@@ -85,19 +105,7 @@ const articles = [
         </dl>
       </section>
 
-      <section class="articles">
-       <h2>Articles</h2>
-        <dl>{
-            articles.map((item) => (
-              <dt>{item.label}</dt>
-              <dd><a href={item.href} target="_blank" rel="noopener noreferrer"
-              class="link--underline link--external"
-              >{item.id}</a></dd>
-            ))
-            }
-        </dl>
-
-      </section>
+      </div>
     </main>
 
     <script>

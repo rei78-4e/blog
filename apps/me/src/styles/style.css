@@ -128,3 +128,11 @@ dd::before {
   font-family: "Victor Mono";
   margin-right: 0.5rem;
 }
+
+.elsewhere {
+  display: flex;
+}
+
+.elsewhere > * {
+  flex: 1;
+}
