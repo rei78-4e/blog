@@ -87,22 +87,16 @@ const dateFormatter = new Intl.DateTimeFormat("ja-JP", {
           <li class="article-item">
             <a
               href={post.data.url}
-              class="article-title link--underline-accent"
+              class="link--underline-accent"
             >
-              {post.data.title}
+            <time>{dateFormatter.format(post.data.date)}</time>
+              <span class="article-title">{post.data.title}</span>
+              {post.data.latest_edit_at && (
+              (<span class="edited_at"> edited </span>
+              <time>{dateFormatter.format(post.data.latest_edit_at)}</time>)
+              )}
+
             </a>
-
-            {post.data.description && (
-              <p class="article-description">{post.data.description}</p>
-            )}
-
-            <div class="article-meta">
-              {post.data.tags?.map((tag) => (
-                <span class="tag">{tag}</span>
-              ))}
-
-              <time>{dateFormatter.format(post.data.date)}</time>
-            </div>
           </li>
         ))
       }
@@ -111,103 +105,19 @@ const dateFormatter = new Intl.DateTimeFormat("ja-JP", {
 </MainLayout>
 
 <style>
-  h2 {
-    font-size: 1.8rem;
-  }
-
   .article-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    border-top: 1px solid var(--line-color);
+    padding-left: 0;
   }
-
   .article-item {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas:
-      "title meta"
-      "description meta";
-    column-gap: 1rem;
-    padding: 0.9rem 0.25rem;
-    border-bottom: 1px solid var(--line-color);
+    list-style: none;
   }
-
-  /* 下線まわりはglobal.cssの.link--underline-accentを使用 */
-  .article-title {
-    grid-area: title;
-    justify-self: start;
-    min-width: 0;
-    max-width: 100%;
-    font-size: 1.08rem;
-    font-weight: 600;
-    line-height: 1.45;
-  }
-
-  .article-title:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 3px;
-    border-radius: 2px;
-  }
-
-  .article-description {
-    grid-area: description;
-    margin: 0.2rem 0 0;
-    font-size: 0.86rem;
-    font-weight: 500;
-    line-height: 1.4;
-    color: var(--text-muted);
-  }
-
-  .article-meta {
-    grid-area: meta;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    flex-wrap: wrap;
-    align-self: center;
-    font-size: 0.78rem;
-    color: var(--text-muted);
-  }
-
-  time {
-    min-width: 5.5rem;
-    margin-left: 0.4rem;
-    color: var(--text-muted);
-    font-size: inherit;
-    text-align: left;
-    white-space: nowrap;
-  }
-
-  /* 共通部分はglobal.cssの.tags / .tagを使用 */
-  .tags {
-    margin-left: 0.5rem;
-  }
-
-  .tag {
-    font-size: inherit;
-    font-weight: 500;
-    margin-left: 0.4rem;
-  }
-
-  @media (max-width: 640px) {
-    .article-item {
-      grid-template-columns: 1fr;
-      grid-template-areas:
-        "title"
-        "description"
-        "meta";
-      padding: 0.8rem 0;
-    }
-
-    .article-meta {
-      justify-content: flex-start;
-      width: 100%;
+  .article-item + li {
       margin-top: 0.3rem;
-    }
-
-    time {
-      margin-left: auto;
-    }
+  }
+  .article-title {
+      margin-left: 1.5em;
+  }
+  .edited_at {
+      margin-left: 1em;
   }
 </style>

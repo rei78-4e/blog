@@ -238,33 +238,6 @@
   overflow-wrap: anywhere;
 }
 
-/* XのoEmbedをビルド時に本文入りHTMLへ変換した静的カード */
-.prose blockquote.x-embed {
-  box-sizing: border-box;
-  width: min(100%, 550px);
-  margin: 1.5rem 0;
-  padding: 1rem 1.15rem;
-  border: 1px solid var(--line-color);
-  border-radius: 12px;
-  background: var(--table-bg);
-  color: var(--text);
-  font-family: var(--base-fonts-sans);
-  font-size: 0.95em;
-  line-height: 1.6;
-}
-
-.prose blockquote.x-embed p {
-  margin: 0 0 0.75rem;
-  font-size: 1em;
-  line-height: 1.65;
-  letter-spacing: 0.02em;
-  white-space: pre-wrap;
-}
-
-.prose blockquote.x-embed--fallback {
-  text-align: center;
-}
-
 /* 出典付きの引用(`#quote(attribution:, url:)[...]`) */
 .prose figure.quote {
   margin: 20px 0;

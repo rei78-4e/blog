@@ -22,4 +22,7 @@ export default defineConfig({
   markdown: {
     processor: unified({ remarkPlugins, rehypePlugins }),
   },
+  redirects: {
+    '/me': 'https://rei78.cc/',
+  }
 });

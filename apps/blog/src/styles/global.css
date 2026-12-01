@@ -58,7 +58,7 @@
   --base-fonts-sans:
     "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans",
     "Roboto", "Noto Sans JP", "Victor Mono", sans;
-  --bgse-fonts-mono:
+  --base-fonts-mono:
     "Victor Mono", "Fira Code", Consolas, "Liberation Mono", Menlo, monospace;
   --header-title-color: #77766d;
 }
