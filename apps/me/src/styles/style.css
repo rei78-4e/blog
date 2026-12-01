@@ -125,9 +125,15 @@ code {
 
 dl {
   display: grid;
-  grid-template-columns: max-content 1fr;
-  column-gap: 0.5rem;
-  row-gap: 0.4rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 0.5rem 1rem;
+}
+
+.dl-pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
 }
 
 dt,
@@ -143,8 +149,9 @@ dd::before {
 
 .elsewhere {
   display: flex;
+  flex-wrap: wrap;
 }
 
 .elsewhere > * {
-  flex: 1;
+  flex: 1 1 18rem;
 }

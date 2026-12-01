@@ -4,31 +4,64 @@ import "../styles/style.css";
 const sns = [
   { label: "Twitter", href: "https://x.com/rei78_4e", id: "rei78_4e" },
   { label: "GitHub", href: "https://github.com/rei78-4e", id: "rei78-4e" },
-  { label: "Instagram", href: "https://www.instagram.com/rei_78_4e/", id: "rei78_4e" },
-  { label: "マシュマロ", href: "https://marshmallow-qa.com/db8xew1t5oa5l19", id: "れいはる"},
-]
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/rei_78_4e/",
+    id: "rei78_4e",
+  },
+  {
+    label: "マシュマロ",
+    href: "https://marshmallow-qa.com/db8xew1t5oa5l19",
+    id: "れいはる",
+  },
+];
 
 const works = [
-  { label: "wlmstr", href: "https://github.com/rei78-4e/wlmstr",
-  desc: "awww を利用した stateful な壁紙管理 CLI ツール。指定したディレクトリ内の画像を順に壁紙を切り替える。" },
-  { label: "cli_playground", href: "https://github.com/rei78-4e/cli_playground",
-  desc: "CLIにおける引数などの一般的な、解析結果のみを表示するコマンド。これは環境を壊さずにCLIを練習するためのもの。" },
-  { label: "discord_shi_bot", href: "https://github.com/rei78-4e/discord_shi_bot",
-  desc: "Cloudflare Workers を使って、テキスト装飾の返信を行うサーバーレス Discord ボット。" },
-  { label: "other repos", href: "https://github.com/rei78-4e?tab=repositories", desc: "他のリポジトリ" },
-]
+  {
+    label: "wlmstr",
+    href: "https://github.com/rei78-4e/wlmstr",
+    desc: "awww を利用した stateful な壁紙管理 CLI ツール。指定したディレクトリ内の画像を順に壁紙を切り替える。",
+  },
+  {
+    label: "cli_playground",
+    href: "https://github.com/rei78-4e/cli_playground",
+    desc: "CLIにおける引数などの一般的な、解析結果のみを表示するコマンド。これは環境を壊さずにCLIを練習するためのもの。",
+  },
+  {
+    label: "discord_shi_bot",
+    href: "https://github.com/rei78-4e/discord_shi_bot",
+    desc: "Cloudflare Workers を使って、テキスト装飾の返信を行うサーバーレス Discord ボット。",
+  },
+  {
+    label: "other repos",
+    href: "https://github.com/rei78-4e?tab=repositories",
+    desc: "他のリポジトリ",
+  },
+];
 
 const articles = [
-  { label: "Compute on Snails (Blog)", href: "https://rei78.cc/blog", id: "blog" },
+  {
+    label: "Compute on Snails (Blog)",
+    href: "https://rei78.cc/blog",
+    id: "blog",
+  },
   { label: "Scrapbox", href: "https://scrapbox.io/rei78/", id: "rei78" },
-  { label: "静かなインターネット", href: "https://sizu.me/rei78", id: "sizu.me" },
-  { label: "Rei78's Static Page", href: "https://rei78-4e.github.io/static-pages/", id: "AI Slopだらけ" }
-]
+  {
+    label: "静かなインターネット",
+    href: "https://sizu.me/rei78",
+    id: "sizu.me",
+  },
+  {
+    label: "Rei78's Static Page",
+    href: "https://rei78-4e.github.io/static-pages/",
+    id: "AI Slopだらけ",
+  },
+];
 ---
 
 <!doctype html>
 <html lang="ja">
-<!-- Hello -->
+  <!-- Hello -->
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -40,71 +73,105 @@ const articles = [
     <main>
       <h1>れいはる(rei78)</h1>
       <div class="main-content">
-      <section class="my-info">
-        <h2>About me</h2>
-        <div class="my-info-head">
-          <img src="/me/logo.png" class="my-logo" />
+        <section class="my-info">
+          <h2>About me</h2>
+          <div class="my-info-head">
+            <img src="/me/logo.png" class="my-logo" />
 
-          <p>(<span class="age">19</span>)RustとかでCLIとかを書いてます. 最近はgleam, OCamlとかの関数型言語, 言語処理系, web apiにも興味あったり. 好きな記号は<code>|</code>と<code>\</code>.</p>
+            <p>
+              (<span class="age">19</span>)RustとかでCLIとかを書いてます.
+              最近はgleam, OCamlとかの関数型言語, 言語処理系, web
+              apiにも興味あったり. 好きな記号は<code>|</code>と<code>\</code>.
+            </p>
+          </div>
 
-        </div>
+          <h3>Loves</h3>
+          <p>
+            文字, パスタ, かわいいもの, 雨, 傘, 硝子, 人形, data-driven,
+            口紅のついた吸い殻, コード, FP, 魔女, パーツの多くてヒラついた服
+          </p>
 
-        <h3>Loves</h3>
-        <p>文字, パスタ, かわいいもの, 雨, 傘, 硝子, 人形, data-driven, 口紅のついた吸い殻, コード, FP, 魔女, パーツの多くてヒラついた服</p>
+          <h3>Development Enviroments</h3>
+          <p>
+            NixOS | Debian, <a
+              href="https://github.com/rei78-4e/dotfiles"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="link--underline link--external">dotfiles</a
+            >
+          </p>
+        </section>
 
-        <h3>Development Enviroments</h3>
-        <p>NixOS | Debian, <a href="https://github.com/rei78-4e/dotfiles"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="link--underline link--external"
-                          >dotfiles</a></p>
-
-      </section>
-
-      <div class="elsewhere">
+        <div class="elsewhere">
           <section class="contacts">
             <h2>Contacts</h2>
             <dl>
               {
                 sns.map((item) => (
-                  <dt>{item.label}</dt>
-                  <dd><a href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="link--underline link--external"
-                  >{item.id}</a></dd>
+                  <div class="dl-pair">
+                    <dt>{item.label}</dt>
+                    <dd>
+                      <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="link--underline link--external"
+                      >
+                        {item.id}
+                      </a>
+                    </dd>
+                  </div>
                 ))
               }
-           </dl>
+            </dl>
           </section>
 
           <section class="articles">
-           <h2>Articles</h2>
-            <dl>{
+            <h2>Articles</h2>
+            <dl>
+              {
                 articles.map((item) => (
-                  <dt>{item.label}</dt>
-                  <dd><a href={item.href} target="_blank" rel="noopener noreferrer"
-                  class="link--underline link--external"
-                  >{item.id}</a></dd>
+                  <div class="dl-pair">
+                    <dt>{item.label}</dt>
+                    <dd>
+                      <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="link--underline link--external"
+                      >
+                        {item.id}
+                      </a>
+                    </dd>
+                  </div>
                 ))
-                }
+              }
             </dl>
           </section>
-      </div>
+        </div>
 
-      <section class="works">
-       <h2>Works</h2>
-        <dl>
-          {
-            works.map((item) => (
-              <dt><a href={item.href} target="_blank" rel="noopener noreferrer"
-              class="link--underline link--external">{item.label}</a></dt>
-              <dd>{item.desc}</dd>
-            ))
-          }
-        </dl>
-      </section>
-
+        <section class="works">
+          <h2>Works</h2>
+          <dl>
+            {
+              works.map((item) => (
+                <div class="dl-pair">
+                  <dt>
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link--underline link--external"
+                    >
+                      {item.label}
+                    </a>
+                  </dt>
+                  <dd>{item.desc}</dd>
+                </div>
+              ))
+            }
+          </dl>
+        </section>
       </div>
     </main>
 
