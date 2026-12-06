@@ -9,17 +9,12 @@
   src: url("../assets/fonts/VictorMonoAll/WOFF2/VictorMono-SemiBold.woff2")
     format("woff2");
   font-display: swap;
-  /* font-weight: 100 900; */
-  /* font-style: normal; */
 }
 
 /* ── theme variables ──────────────────────────────── */
 
-/* Default (light) theme: Uncoated Paper
-   https://gist.github.com/rei78-4e/93be316ea170ad4a9f66a487a117c517
-   紙面は透けない: opaque, no gloss. */
 :root {
-  --background: #fcfcfa;
+  --background: #fff;
   --text: #2d302b;
   --heading-color: #2d302b;
   --a-link: #b85773;
@@ -38,7 +33,7 @@
   --table-stripe-bg: #f6f2e9;
   --table-hover-bg: #ead2d9;
 
-  /* 両テーマ共通(darkでの上書きなし) */
+  /* share both themes (don't overwrite in dark-mode) */
   --accent: #da70d6;
   --border-strong: #545454;
   --code-bg: #24292e;
@@ -50,7 +45,7 @@
   --callout-message-bg: rgba(234, 179, 8, 0.05);
   --callout-alert-border: #ef4444;
   --callout-alert-bg: rgba(239, 68, 68, 0.05);
-  /* pros/consマーカー: lightは本文色のまま */
+
   --pros-color: currentColor;
   --cons-color: currentColor;
   --floating-btn-shadow: rgba(0, 0, 0, 0.15);
@@ -122,9 +117,10 @@ body {
   color: var(--text);
   transition: background-color 0.3s ease;
 
-  width: 70%;
+  /* width: 70%; */
   max-width: 750px;
-  margin: 0 auto;
+  /* margin: 0 auto; */
+  margin-left: 2rem;
   box-sizing: border-box;
 
   p {

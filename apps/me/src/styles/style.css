@@ -26,6 +26,7 @@ body {
   max-width: 680px;
   margin-left: auto;
   margin-right: auto;
+  /* margin-left: 2rem; */
   font-family:
     "Helvetica Neue", "Liberation Sans", Arial, "Hiragino Kaku Gothic ProN",
     "Hiragino Sans", "Roboto", "Noto Sans JP", "Victor Mono", sans;
