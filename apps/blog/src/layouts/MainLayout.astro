@@ -35,8 +35,20 @@ const rssUrl = new URL(blogPath("/rss.xml"), Astro.site).href;
       )
     }
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href={blogPath("/favicon.svg")} type="image/svg+xml" />
     <link rel="icon" href={blogPath("/favicon.ico")} sizes="any" />
+    <link
+      rel="icon"
+      href={blogPath("/favicon-32.png")}
+      type="image/png"
+      sizes="32x32"
+    />
+    <link
+      rel="icon"
+      href={blogPath("/favicon-192.png")}
+      type="image/png"
+      sizes="192x192"
+    />
+    <link rel="apple-touch-icon" href={blogPath("/apple-touch-icon.png")} />
     <link
       rel="alternate"
       type="application/rss+xml"
