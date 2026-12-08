@@ -26,3 +26,4 @@ published: true
 - https://x.com/Zaslon/status/1837454086217568329
 - [理解と集中を手放さないため、紙とペンを使ってAIと対話する -- 2026-11-27](https://motemen.hatenablog.com/entry/2026/11/scribe-loop)
 - https://x.com/Sapphire_Lilith/status/1495250190160506881
+- https://x.com/Sapphire_Lilith/status/2130325980732670385
