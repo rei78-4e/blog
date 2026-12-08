@@ -156,3 +156,7 @@ dd::before {
 .elsewhere > * {
   flex: 1 1 18rem;
 }
+
+footer {
+  border-top: 1px solid #444;
+}
