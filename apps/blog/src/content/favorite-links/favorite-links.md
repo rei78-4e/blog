@@ -1,7 +1,7 @@
 ---
 title: "ふぁぼlinks"
 date: 2026-10-20
-latest_edit_at: 2026-11-28
+latest_edit_at: 2026-12-11
 description: "お気に入りの記事とか言葉とか"
 tags: []
 published: true
@@ -27,3 +27,5 @@ published: true
 - [理解と集中を手放さないため、紙とペンを使ってAIと対話する -- 2026-11-27](https://motemen.hatenablog.com/entry/2026/11/scribe-loop)
 - https://x.com/Sapphire_Lilith/status/1495250190160506881
 - https://x.com/Sapphire_Lilith/status/2130325980732670385
+- https://x.com/shiromurasaki_/status/2130463251498676255
+- https://x.com/a_oguri/status/2130869881306583234
