@@ -2,7 +2,6 @@
 title: "Nape Proを買ったよ"
 date: 2026-08-28
 description: "まだ慣れない..."
-tags: ["gadget"]
 published: false
 ---
 

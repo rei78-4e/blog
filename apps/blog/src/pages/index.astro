@@ -16,7 +16,6 @@ type ExternalPost = {
   date: string;
   url: string;
   description?: string;
-  tags: string[];
   published: boolean;
 };
 
@@ -27,7 +26,6 @@ type BlogItem = {
     date: Date;
     latest_edit_at?: Date;
     description?: string;
-    tags?: string[];
     published?: boolean;
     url?: string;
   };
@@ -39,7 +37,6 @@ const externalPosts: BlogItem[] = external.map((item) => ({
     title: item.title,
     date: new Date(item.date),
     description: item.description?.trim() || undefined,
-    tags: item.tags,
     published: true,
     url: item.url,
   },
@@ -53,7 +50,6 @@ const astroPosts: BlogItem[] = posts.map((post) => ({
     date: post.data.date,
     latest_edit_at: post.data.latest_edit_at,
     description: post.data.description?.trim() || undefined,
-    tags: post.data.tags,
     published: post.data.published,
     url: blogPath(`/${post.id.split("/")[0]}/`),
   },

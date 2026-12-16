@@ -2,7 +2,6 @@
 title: "消極的にLinuxを選ぶという事"
 date: 2026-09-21
 description: "致し方なく使っているところはあるよね"
-tags: ["linux"]
 published: false
 ---
 

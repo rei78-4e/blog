@@ -2,7 +2,6 @@
 title: "Zsh便利集"
 date: 2026-07-07
 description: "short hund集的な"
-tags: ["zsh"]
 published: true
 ---
 

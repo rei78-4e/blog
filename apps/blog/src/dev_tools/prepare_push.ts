@@ -17,12 +17,11 @@ if (process.argv.includes("--help") || process.argv.includes("-h")) {
   console.log(`Usage: npm run prepare:git [--check] [--skip-build]
 
 Prepares the working tree before Git operations:
-  1. normalize, deduplicate, and sort tags
-  2. compress eligible images in src/content
-  3. format source and configuration files with Prettier
-  4. build the production site
+  1. compress eligible images in src/content
+  2. format source and configuration files with Prettier
+  3. build the production site
 
-  --check       inspect tags and images without changing files; still builds
+  --check       inspect images without changing files; still builds
   --skip-build  skip the production build
 `);
   process.exit(0);
@@ -41,13 +40,6 @@ if (!existsSync(`${root}/package.json`)) {
   console.error("Run this command from the repository root.");
   process.exit(2);
 }
-
-console.log(`\n==> Tag ${check ? "check" : "normalization and sorting"}`);
-await run([
-  "node",
-  "src/dev_tools/check_tags.ts",
-  ...(check ? ["--check", "--sort"] : ["--fix", "--sort"]),
-]);
 
 console.log(`\n==> Image compression (${check ? "dry run" : "apply"})`);
 await run([

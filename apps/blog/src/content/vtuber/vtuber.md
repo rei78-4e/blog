@@ -2,7 +2,6 @@
 title: "Vtuber"
 date: 2026-08-01
 description: ""
-tags: []
 published: false
 ---
 

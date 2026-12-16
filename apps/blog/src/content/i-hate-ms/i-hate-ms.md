@@ -2,7 +2,6 @@
 title: "MSとそれなりに和解できたと思っていた"
 date: 2026-08-22
 description: "プログラミング宗教"
-tags: ["column"]
 published: true
 ---
 

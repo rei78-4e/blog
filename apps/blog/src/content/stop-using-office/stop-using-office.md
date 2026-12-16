@@ -2,7 +2,6 @@
 title: "Stop Using Office"
 date: 2026-10-13
 description: "Officeというツールはオフィスで使うツールです."
-tags: []
 published: false
 ---
 

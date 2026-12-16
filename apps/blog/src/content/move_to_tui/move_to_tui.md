@@ -2,7 +2,6 @@
 title: "Move to TUI"
 date: 2026-05-19
 description: "TUI tools as GUI alternatives"
-tags: ["tui"]
 published: true
 ---
 

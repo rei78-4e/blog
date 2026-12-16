@@ -2,7 +2,6 @@
 title: "キーボードが買えない"
 date: 2026-07-28
 description: "ラップトップに慣れすぎた"
-tags: ["keyboard"]
 published: true
 ---
 

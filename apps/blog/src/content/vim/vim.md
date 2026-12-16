@@ -2,7 +2,6 @@
 title: "Vim"
 date: 2026-03-30
 description: "Vim"
-tags: ["vim"]
 published: false
 ---
 

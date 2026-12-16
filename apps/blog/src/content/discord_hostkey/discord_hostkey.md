@@ -2,7 +2,6 @@
 title: "Discord hotkey"
 date: 2026-05-17
 description: "Discord hotkey メモ"
-tags: ["discord"]
 published: true
 ---
 

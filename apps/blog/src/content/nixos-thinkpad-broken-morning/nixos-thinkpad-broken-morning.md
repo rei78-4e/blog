@@ -2,7 +2,6 @@
 title: "朝起きたらNixOSなThinkPadが壊れていたので、OSを入れ替えた"
 date: 2026-06-06
 description: "ぶっ壊れたNixOS ThinkPadを復旧させたかった話"
-tags: ["linux", "nix", "repair"]
 published: true
 ---
 

@@ -2,7 +2,6 @@
 title: "はじめての記事"
 date: 2026-03-16
 description: "最初の投稿"
-tags: ["astro", "blog"]
 published: false
 ---
 

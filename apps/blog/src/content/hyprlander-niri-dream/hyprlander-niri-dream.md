@@ -2,7 +2,6 @@
 title: "HyprlanderはNiriの夢を見るのか"
 date: 2026-07-09
 description: "Hyprlandに慣れた人間がNiriに触れた感想"
-tags: ["hyprland", "niri", "wayland", "wm"]
 published: true
 ---
 

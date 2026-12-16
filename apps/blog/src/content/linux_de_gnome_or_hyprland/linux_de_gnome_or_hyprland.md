@@ -2,7 +2,6 @@
 title: "Linuxのデスクトップ環境について。GNOMEとhyprlandはどちらがいいのか?"
 date: 2026-02-08
 description: ""
-tags: ["de", "linux"]
 published: true
 ---
 

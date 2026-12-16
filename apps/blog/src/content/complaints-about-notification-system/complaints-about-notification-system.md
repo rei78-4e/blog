@@ -2,7 +2,6 @@
 title: "通知システムへの愚痴"
 date: 2026-05-31
 description: "XのDMの通知が使いにくい. 通知システムの与えるユーザーへの認知負荷について"
-tags: ["note"]
 published: true
 ---
 

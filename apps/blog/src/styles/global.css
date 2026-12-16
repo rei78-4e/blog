@@ -40,7 +40,6 @@
   --code-fg: #f8f8f2;
 
   --text-muted: #666;
-  --tag-text: #333;
   --callout-message-border: #eab308;
   --callout-message-bg: rgba(234, 179, 8, 0.05);
   --callout-alert-border: #ef4444;
@@ -79,7 +78,6 @@
   --table-hover-bg: #3d3d3d;
 
   --text-muted: #b0b0b0;
-  --tag-text: #d1d1d1;
   --callout-message-border: #facc15;
   --callout-message-bg: rgba(234, 179, 8, 0.1);
   --callout-alert-border: #f87171;
@@ -228,24 +226,6 @@ a.link--underline-accent:visited {
 a.link--underline-accent:hover {
   color: var(--accent);
   background-size: 100% 1.5px;
-}
-
-/* タグ(トップの記事一覧と記事メタで共通) */
-.tags {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
-.tag {
-  display: inline-block;
-  color: var(--tag-text);
-}
-
-.tag::before {
-  content: "#";
-  color: var(--text-muted);
-  margin-right: 0.15rem;
 }
 
 /* ── table ────────────────────────────────────────── */

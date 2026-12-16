@@ -2,7 +2,6 @@
 title: "Excelは組版じゃない"
 date: 2026-07-29
 description: ".xlsxで提出の授業を許さない"
-tags: ["vent"]
 published: true
 ---
 

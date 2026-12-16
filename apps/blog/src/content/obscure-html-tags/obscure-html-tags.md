@@ -2,7 +2,6 @@
 title: "少しニッチなhtml"
 date: 2026-10-03
 description: "html何もわからない"
-tags: ["html"]
 published: true
 ---
 

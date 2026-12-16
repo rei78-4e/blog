@@ -2,7 +2,6 @@
 title: "reiについて"
 date: 2026-09-15
 description: "rei"
-tags: []
 published: false
 ---
 

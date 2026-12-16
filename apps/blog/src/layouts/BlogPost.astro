@@ -15,7 +15,6 @@ const {
   description,
   wordCount,
   slug,
-  tags,
 } = Astro.props as {
   title: string;
   date?: Date;
@@ -24,7 +23,6 @@ const {
   description?: string;
   wordCount?: number;
   slug: string;
-  tags?: string[];
 };
 const trimmedDescription = description?.trim();
 const ogImage = slug
@@ -64,15 +62,6 @@ const url = new URL(Astro.url.pathname, Astro.site).href;
               </time>
             )}
           </span>
-        )
-      }
-      {
-        tags && tags.length > 0 && (
-          <div class="tags">
-            {tags.map((tag) => (
-              <span class="tag">{tag}</span>
-            ))}
-          </div>
         )
       }
       <span class="raw-links">
@@ -281,6 +270,7 @@ const url = new URL(Astro.url.pathname, Astro.site).href;
         '<button id="img-lightbox-prev" class="img-lightbox-nav" aria-label="前の画像">‹</button>' +
         '<img id="img-lightbox-img" alt="" />' +
         '<button id="img-lightbox-next" class="img-lightbox-nav" aria-label="次の画像">›</button>' +
+        '<span id="img-lightbox-caption"></span>' +
         '<span id="img-lightbox-count" aria-hidden="true"></span>';
       document.body.appendChild(overlay);
 
@@ -288,6 +278,7 @@ const url = new URL(Astro.url.pathname, Astro.site).href;
       const prevBtn = overlay.querySelector("#img-lightbox-prev");
       const nextBtn = overlay.querySelector("#img-lightbox-next");
       const countEl = overlay.querySelector("#img-lightbox-count");
+      const captionEl = overlay.querySelector("#img-lightbox-caption");
 
       const images = [...document.querySelectorAll(".prose img")].filter(
         (img) => !img.alt?.includes("#no-lightbox"),
@@ -299,6 +290,13 @@ const url = new URL(Astro.url.pathname, Astro.site).href;
         index = i;
         lbImg.src = images[i].src;
         lbImg.alt = images[i].alt;
+        // Show alt as a caption, minus `#flag` suffixes (#small, #upper, …).
+        const caption = images[i].alt
+          .replace(/#[a-z-]+/g, "")
+          .replace(/\s+/g, " ")
+          .trim();
+        captionEl.textContent = caption;
+        captionEl.hidden = !caption;
         const multi = images.length > 1;
         prevBtn.hidden = !multi || i === 0;
         nextBtn.hidden = !multi || i === images.length - 1;

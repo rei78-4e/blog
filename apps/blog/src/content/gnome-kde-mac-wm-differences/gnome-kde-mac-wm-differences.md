@@ -2,7 +2,6 @@
 title: "GNOME/KDEとMacのWMは何が違うのか?"
 date: 2026-06-09
 description: "どちらも同じStacking WMだが操作感は異なる。その差を考える記事"
-tags: ["column", "linux", "mac", "wm"]
 published: false
 ---
 

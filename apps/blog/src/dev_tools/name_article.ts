@@ -77,19 +77,8 @@ const read_string = (name: string) => {
   return value?.[1] ?? value?.[2] ?? value?.[3]?.trim() ?? "";
 };
 
-const read_tags = () => {
-  const raw = frontmatter.match(/^tags:\s*\[(.*)\]\s*$/m)?.[1];
-  if (raw === undefined) return [];
-
-  return raw
-    .split(",")
-    .map((tag) => tag.trim().replace(/^["']|["']$/g, ""))
-    .filter(Boolean);
-};
-
 const current_title = read_string("title");
 const current_description = read_string("description");
-const current_tags = read_tags();
 const current_date = read_string("date") || null;
 const current_published =
   frontmatter.match(/^published:\s*(true|false)\s*$/m)?.[1] === "true";
@@ -114,12 +103,6 @@ const resp = await with_prompts_on_stderr(() =>
       initial: current_description,
     },
     {
-      type: "text",
-      name: "tags",
-      message: "enter the values separated by ` ` or `,`.",
-      initial: current_tags.join(" "),
-    },
-    {
       type: "confirm",
       name: "is_public",
       message: "is public?",
@@ -139,10 +122,6 @@ if (!title) {
 }
 
 const description = String(resp.desc ?? "").trim();
-const tags = String(resp.tags ?? "")
-  .split(/[ ,]+/)
-  .map((tag) => tag.trim())
-  .filter(Boolean);
 const published = Boolean(resp.is_public);
 
 const input_slug = String(resp.slug ?? "").trim();
@@ -164,7 +143,6 @@ const output = [
   `title: "${title}"`,
   `date: ${date}`,
   `description: "${description}"`,
-  `tags: [${tags.map((tag) => `"${tag}"`).join(", ")}]`,
   `published: ${published}`,
   "---",
   "",

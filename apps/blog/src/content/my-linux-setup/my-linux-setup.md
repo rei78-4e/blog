@@ -2,7 +2,6 @@
 title: "私のLinux環境を晒す(自慢)"
 date: 2026-07-01
 description: "hyprlandとかぁ"
-tags: ["column", "dev", "env", "nvim"]
 published: true
 ---
 

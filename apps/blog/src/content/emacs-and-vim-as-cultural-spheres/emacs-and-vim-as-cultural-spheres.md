@@ -2,7 +2,6 @@
 title: "文化圏としてのVimとかEmacsとか"
 date: 2026-08-22
 description: "Emacsは抽象環境ぽさがある"
-tags: ["nvim", "emacs", "lisp", "editor"]
 published: true
 ---
 

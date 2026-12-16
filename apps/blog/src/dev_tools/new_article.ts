@@ -44,7 +44,6 @@ const frontmatter = [
   'title: ""',
   `date: ${date}`,
   'description: ""',
-  "tags: []",
   "published: false",
   "---",
   "",

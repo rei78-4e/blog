@@ -2,7 +2,6 @@
 title: "works"
 date: 2026-07-28
 description: "作ったものとか"
-tags: ["me"]
 published: true
 ---
 

@@ -2,7 +2,6 @@
 title: "ハックを求めないでほしい"
 date: 2026-06-21
 description: "カーソル移動のハッカーになりたいわけじゃないのよ. あるいはHelixの悪口"
-tags: ["editor", "helix", "vim"]
 published: false
 ---
 

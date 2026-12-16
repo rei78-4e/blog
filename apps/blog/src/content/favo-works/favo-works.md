@@ -2,7 +2,6 @@
 title: "お気に入りの作品とか"
 date: 2026-11-11
 description: ""
-tags: []
 published: true
 ---
 

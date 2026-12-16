@@ -40,8 +40,6 @@
     }
   }
 
-  /* .tags / .tag はglobal.cssの共通定義を使用 */
-
   .raw-links {
     display: inline-flex;
     align-items: center;
@@ -496,6 +494,45 @@
   height: auto;
 }
 
+/* ── img caption (alt text shown on hover) ── */
+.prose .img-cap {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.prose .img-cap--auto { width: fit-content; max-width: 100%; }
+.prose .img-cap--small { width: 200px; max-width: 100%; }
+.prose .img-cap--medium { width: 48%; }
+.prose .img-cap--middle { width: 50%; }
+.prose .img-cap--upper { width: 80%; }
+
+/* The wrapper owns the size; the image just fills it. */
+.prose .img-cap > img { display: block; width: 100%; }
+.prose .img-cap--auto > img { width: auto; max-width: 100%; }
+
+.prose .img-cap__text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.4rem 0.6rem;
+  background: rgb(0 0 0 / 0.65);
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  opacity: 0;
+  transition: opacity 0.15s;
+  pointer-events: none;
+}
+
+.prose .img-cap:hover .img-cap__text { opacity: 1; }
+
+/* Touch devices can't hover: show the caption permanently. */
+@media (hover: none) {
+  .prose .img-cap__text { opacity: 1; }
+}
+
 /* ── image-row ────────────────────────── */
 /* Markdown wraps consecutive images in a <p>, so the flex container is the
    paragraph inside the directive's div, not the div itself. */
@@ -566,63 +603,6 @@
 
 @media (max-width: 480px) {
   .prose .image-row p {
-    gap: 0.4rem;
-  }
-}
-
-/* ── row ──────────────────────────────── */
-/* Each nested `:::` block is one generic row item. */
-.prose .row--blocks {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.6rem;
-  margin: 1rem 0;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: thin;
-  scrollbar-color: var(--blockquote-border) transparent;
-}
-
-.prose .row--blocks > .row__item {
-  flex: 0 0 auto;
-  margin-block: 0;
-  max-width: min(100%, 24rem);
-}
-
-.prose .row--blocks > .row__item:only-child {
-  max-width: 100%;
-}
-
-.prose .row--blocks > .row__item:first-child:nth-last-child(2),
-.prose .row--blocks > .row__item:first-child:nth-last-child(2) ~ .row__item {
-  flex: 1 1 0;
-  min-width: 0;
-  max-width: none;
-}
-
-.prose .row--blocks > .row__item > :first-child {
-  margin-top: 0;
-}
-
-.prose .row--blocks > .row__item > :last-child {
-  margin-bottom: 0;
-}
-
-.prose .row--blocks::-webkit-scrollbar {
-  height: 6px;
-}
-
-.prose .row--blocks::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.prose .row--blocks::-webkit-scrollbar-thumb {
-  background: var(--blockquote-border);
-  border-radius: 3px;
-}
-
-@media (max-width: 480px) {
-  .prose .row--blocks {
     gap: 0.4rem;
   }
 }
@@ -866,6 +846,26 @@
   right: max(0.8rem, calc(50vw - 600px - 3.4rem));
 }
 
+#img-lightbox-caption {
+  position: fixed;
+  bottom: 3.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: min(90vw, 40rem);
+  color: #f7f2f2;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 6px;
+  padding: 0.3rem 0.8rem;
+  pointer-events: none;
+}
+
+#img-lightbox-caption[hidden] {
+  display: none;
+}
+
 #img-lightbox-count {
   position: fixed;
   bottom: 1rem;
@@ -902,6 +902,11 @@
 
   #img-lightbox-count {
     bottom: 1.55rem;
+  }
+
+  /* Keep clear of the bottom-corner nav buttons. */
+  #img-lightbox-caption {
+    bottom: 4.6rem;
   }
 }
 

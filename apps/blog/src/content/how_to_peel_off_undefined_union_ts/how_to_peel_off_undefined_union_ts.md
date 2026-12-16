@@ -1,7 +1,6 @@
 ---
 title: "TSでundefined unitonの剥がし方"
 date: 2026-05-12
-tags: ["ts"]
 published: false
 ---
 

@@ -2,7 +2,6 @@
 title: "nixメモ"
 date: 2026-06-30
 description: "nixに関するメモ書き"
-tags: ["memo", "nix"]
 published: true
 ---
 

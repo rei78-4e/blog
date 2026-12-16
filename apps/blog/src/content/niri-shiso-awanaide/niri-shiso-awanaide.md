@@ -2,7 +2,6 @@
 title: "niriはいいけど根本的に思想が合わない"
 date: 2026-07-26
 description: "惜しいけどきっとここは折り合わない"
-tags: ["hyprland", "niri"]
 published: true
 ---
 

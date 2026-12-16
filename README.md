@@ -21,7 +21,6 @@ npm run dev:me
 npm run build     # production build for blog and me
 npm run preview   # preview on localhost:8000
 npm run preview:blog
-npm run tags:check
 ```
 production build generates each site at `dist/blog/` and `dist/me/`. 
 

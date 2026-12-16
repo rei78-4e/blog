@@ -3,7 +3,6 @@ title: "Reiについて"
 date: 2026-06-25
 latest_edit_at: 2026-07-28
 description: "小説とか用の、Techじゃない創作の名義です"
-tags: ["me"]
 published: false
 ---
 

@@ -2,7 +2,6 @@
 title: "ChromeBookに流行って欲しい"
 date: 2026-02-01
 description: "Linuxを流行らせるにはchromeOSの普及が効果的?"
-tags: ["chromeos", "linux", "os"]
 published: true
 ---
 

@@ -2,7 +2,6 @@
 title: "Neovim toggle-term内のスペースが重い"
 date: 2026-07-01
 description: "SPCのtimeoutが原因でした"
-tags: ["fix", "nvim", "term"]
 published: true
 ---
 

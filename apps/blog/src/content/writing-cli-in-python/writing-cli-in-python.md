@@ -2,7 +2,6 @@
 title: "pythonでcliを書くメモ"
 date: 2026-09-20
 description: "Pyで完結するものに関しては強力よね"
-tags: [python]
 published: true
 ---
 

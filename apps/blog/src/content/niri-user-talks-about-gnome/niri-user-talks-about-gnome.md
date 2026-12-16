@@ -2,7 +2,6 @@
 title: "GNOMEについてniriユーザーの語るところ"
 date: 2026-09-09
 description: "GNOMEもいいんだけどね"
-tags: ["niri", "gnome"]
 published: true
 ---
 

@@ -2,7 +2,6 @@
 title: "ブラウザをvimする"
 date: 2026-08-01
 description: "Vimiumとかメジャーサイトのキーバインドとか"
-tags: ["browser", "vim"]
 published: true
 ---
 

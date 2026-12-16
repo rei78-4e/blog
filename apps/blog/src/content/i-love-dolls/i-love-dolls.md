@@ -2,7 +2,6 @@
 title: "人形が好き"
 date: 2026-08-25
 description: "人を模して近づこうと作られたもの"
-tags: ["column"]
 published: false
 ---
 

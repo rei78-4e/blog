@@ -2,7 +2,6 @@
 title: "好きな本とか"
 date: 2026-09-08
 description: "my favorite books..."
-tags: ["me"]
 published: true
 ---
 

@@ -2,7 +2,6 @@
 title: "好きな概念発表会"
 date: 2026-09-08
 description: "好きな単語とかね"
-tags: ["poem"]
 published: false
 ---
 
