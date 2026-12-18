@@ -28,3 +28,4 @@ published: true
 - https://x.com/Sapphire_Lilith/status/2130325980732670385
 - https://x.com/shiromurasaki_/status/2130463251498676255
 - https://x.com/a_oguri/status/2130869881306583234
+- https://x.com/Sapphire_Lilith/status/2133780040349626560
